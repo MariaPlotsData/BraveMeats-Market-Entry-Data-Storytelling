@@ -18,7 +18,8 @@ The assignment provided six years of competitive retail pricing data (`2020–20
 Rather than placing a crowded multi-brand chart on a single slide, I structured a **32-slide progressive disclosure narrative**—walking stakeholders step-by-step through each market chapter before framing the final 2025 launch decision between **$290 (Volume First)** and **$340 (Credibility & Margin First)**.
 
 ### Visual Summary: The Complete Pricing Picture (2020–2025)
-<img width="1657" height="982" alt="BraveMeats_Pricing_Overview_Preview" src="https://github.com/user-attachments/assets/26034841-7088-4859-876a-93b82839bfe0" />
+<img width="1657" height="982" alt="Visual Pricing Summary Preview" src="https://github.com/user-attachments/assets/73e607a9-a009-4def-b31e-d50fb66bc9dc" />
+
 
 ---
 
