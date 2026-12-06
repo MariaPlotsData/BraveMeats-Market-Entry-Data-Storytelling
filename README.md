@@ -2,7 +2,7 @@
 
 **Program:** Job Ready Data Analyst Bootcamp — Brave Analytics (Week 2: Data Visualization & Storytelling Module)  
 **Tools & Techniques:** Microsoft PowerPoint, Excel, Progressive Disclosure Storytelling, Competitive Pricing Analysis, Behavioral Economics  
-**Deliverables Included:** Executive Slide Deck (`.pdf` / `.pptx`), Summary Chart Preview (`.png`)
+**Deliverables Included:** Executive Slide Deck (`.pdf` / `.pptx`), Visual Pricing Summary Preview (`.png`)
 
 ---
 
